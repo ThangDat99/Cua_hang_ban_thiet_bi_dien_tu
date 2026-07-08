@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Đặt hàng thành công - OnlineShop</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th, td {
+            padding: 8px;
+        }
+
+        p {
+            margin: 3px 0;
+        }
+
+        tfoot td {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <p>Xin chào [HoVaTen]!</p>
+    <p>Xin cảm ơn bạn đã đặt hàng tại OnlineShop.</p>
+
+    <p>Thông tin giao hàng:</p>
+    <p>- Điện thoại: <strong>[DienThoaiGiaoHang]</strong></p>
+    <p>- Địa chỉ giao hàng: <strong>[DiaChiGiaoHang]</strong></p>
+    <p>- Phương thức thanh toán: <strong>[PhuongThucThanhToan]</strong></p>
+    <p>Thông tin đơn hàng bao gồm:</p>
+    <table border="1">
+        <thead>
+            <tr>
+                <th width="5%">STT</th>
+                <th>Sản phẩm</th>
+                <th width="5%">SL</th>
+                <th width="15%">Đơn giá</th>
+                <th width="20%">Thành tiền</th>
+            </tr>
+        </thead>
+        <tbody>
+            [DatHang_ChiTiet]
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="4" style="text-align:left">Tổng tiền sản phẩm:</td>
+                <td style="text-align:right"><strong>[TongTienSanPham]</strong><sup>đ</sup></td>
+            </tr>
+            <tr>
+                <td colspan="4" style="text-align:left">Phí vận chuyển:</td>
+                <td style="text-align:right">50,000<sup>đ</sup></td>
+            </tr>
+            <tr>
+                <td colspan="4" style="text-align:left">Tổng thanh toán:</td>
+                <td style="text-align:right"><strong>[TongThanhToan]</strong><sup>đ</sup></td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <p>Trân trọng,</p>
+    <p>Nguyễn Thắng Đạt</p>
+</body>
+</html>

@@ -1,0 +1,115 @@
+﻿@{
+	ViewData["Title"] = "Liên hệ";
+}
+<div class="bg-secondary py-4">
+	<div class="container d-lg-flex justify-content-between py-2 py-lg-3">
+		<div class="order-lg-2 mb-3 mb-lg-0 pt-lg-2">
+			<nav aria-label="breadcrumb">
+				<ol class="breadcrumb flex-lg-nowrap justify-content-center justify-content-lg-start">
+					<li class="breadcrumb-item">
+						<a class="text-nowrap" asp-area="" asp-controller="Home" asp-action="Index"><i class="ci-home"></i>Trang chủ</a>
+					</li>
+					<li class="breadcrumb-item text-nowrap active" aria-current="page">Liên hệ</li>
+				</ol>
+			</nav>
+		</div>
+		<div class="order-lg-1 pe-lg-4 text-center text-lg-start">
+			<h1 class="h3 mb-0">Liên hệ</h1>
+		</div>
+	</div>
+</div>
+<section class="container-fluid pt-grid-gutter">
+	<div class="row">
+		<div class="col-xl-3 col-sm-6 mb-grid-gutter">
+			<a class="card h-100" href="#map" data-scroll>
+				<div class="card-body text-center">
+					<i class="ci-location h3 mt-2 mb-4 text-primary"></i>
+					<h3 class="h6 mb-2">Địa chỉ cửa hàng</h3>
+					<p class="fs-sm text-muted">Mỹ Thới, Long Xuyên, An Giang</p>
+					<div class="fs-sm text-primary">Xem bản đồ<i class="ci-arrow-right align-middle ms-1"></i></div>
+				</div>
+			</a>
+		</div>
+		<div class="col-xl-3 col-sm-6 mb-grid-gutter">
+			<div class="card h-100">
+				<div class="card-body text-center">
+					<i class="ci-time h3 mt-2 mb-4 text-primary"></i>
+					<h3 class="h6 mb-3">Giờ làm việc</h3>
+					<ul class="list-unstyled fs-sm text-muted mb-0">
+						<li>Thứ 2 - Chủ nhật: 08:00 AM - 22:00 PM</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+		<div class="col-xl-3 col-sm-6 mb-grid-gutter">
+			<div class="card h-100">
+				<div class="card-body text-center">
+					<i class="ci-phone h3 mt-2 mb-4 text-primary"></i>
+					<h3 class="h6 mb-3">Điện thoại</h3>
+					<ul class="list-unstyled fs-sm mb-0">
+						<li>
+							<span class="text-muted me-1">Hỗ trợ tư vấn:</span>
+							<a class="nav-link-style" href="tel:+84384331297">+84 0384331297</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+		<div class="col-xl-3 col-sm-6 mb-grid-gutter">
+			<div class="card h-100">
+				<div class="card-body text-center">
+					<i class="ci-mail h3 mt-2 mb-4 text-primary"></i>
+					<h3 class="h6 mb-3">Địa chỉ email</h3>
+					<ul class="list-unstyled fs-sm mb-0">
+						<li>
+							<span class="text-muted me-1">Hỗ trợ tư vấn:</span>
+							<a class="nav-link-style" href="mailto:dat_dth225625@student.agu.edu.vn">dat_dth225625@student.agu.edu.vn</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<div class="container-fluid px-0" id="map">
+	<div class="row g-0">
+		<div class="col-lg-6 iframe-full-height-wrap">
+			<iframe class="iframe-full-height" width="100" height="350" style="border:0;"
+					loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+					src="https://www.google.com/maps?q=An+Giang+University+(AGU),+Long+Xuyen,+An+Giang,+Vietnam&output=embed">
+			</iframe>
+
+		</div>
+		<div class="col-lg-6 px-4 px-xl-5 py-5 border-top">
+			<h2 class="h4 mb-4">Gửi đánh giá hoặc vấn đề bạn đang gặp phải</h2>
+			<form class="needs-validation mb-3" asp-controller="Contact" asp-action="SendMessage" novalidate>
+				<div class="row g-3">
+					<div class="col-sm-6">
+						<label class="form-label" for="HoVaTen">Họ và tên:&nbsp;<span class="text-danger">*</span></label>
+						<input class="form-control" type="text" id="HoVaTen" placeholder="Nhập họ và tên" required />
+						<div class="invalid-feedback">Vui lòng nhập họ và tên của bạn!</div>
+					</div>
+					<div class="col-sm-6">
+						<label class="form-label" for="Email">Địa chỉ email:&nbsp;<span class="text-danger">*</span></label>
+						<input class="form-control" type="email" id="Email" placeholder="abc@gmail.com" required />
+						<div class="invalid-feedback">Địa chỉ email không được bỏ trống!</div>
+					</div>
+					<div class="col-sm-6">
+						<label class="form-label" for="DienThoai">Điện thoại:&nbsp;<span class="text-danger">*</span></label>
+						<input class="form-control" type="text" id="DienThoai" placeholder="0123 456 789" required />
+						<div class="invalid-feedback">Vui lòng cung cấp số điện thoại hợp lệ!</div>
+					</div>
+					<div class="col-sm-6">
+						<label class="form-label" for="ChuDe">Chủ đề:</label>
+						<input class="form-control" type="text" id="ChuDe" placeholder="Bạn đang gặp phải vấn đề gì?" />
+					</div>
+					<div class="col-12">
+						<label class="form-label" for="NoiDung">Nội dung tin nhắn:&nbsp;<span class="text-danger">*</span></label>
+						<textarea class="form-control" id="NoiDung" rows="6" placeholder="Hãy mô tả chi tiết yêu cầu của bạn" required></textarea>
+						<div class="invalid-feedback">Nội dung tin nhắn không được bỏ trống!</div><button class="btn btn-primary mt-4" type="submit">Gửi tin nhắn</button>
+					</div>
+				</div>
+			</form>
+		</div>
+	</div>
+</div>

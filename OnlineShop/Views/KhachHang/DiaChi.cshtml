@@ -1,0 +1,389 @@
+﻿@model IEnumerable<OnlineShop.Models.NguoiDung_DiaChi>
+@using OnlineShop.Models
+@{
+    ViewData["Title"] = "Hồ sơ địa chỉ";
+
+    // Lấy thông tin người dùng do controller đẩy sang
+    var nd = ViewBag.NguoiDung as NguoiDung;
+    string hoVaTen = nd?.HoVaTen ?? "Khách hàng";
+    string email = nd?.Email ?? "";
+
+    var macDinhId = ViewBag.MacDinhId as int? ?? 0;
+
+    var soLuongDonHang = 0;
+    if (TempData["SoLuongDonHang"] != null)
+        int.TryParse(TempData["SoLuongDonHang"]?.ToString(), out soLuongDonHang);
+}
+
+<div class="page-title-overlap bg-dark pt-4">
+    <div class="container d-lg-flex justify-content-between py-2 py-lg-3">
+        <div class="order-lg-2 mb-3 mb-lg-0 pt-lg-2">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb breadcrumb-light flex-lg-nowrap justify-content-center justify-content-lg-start">
+                    <li class="breadcrumb-item">
+                        <a class="text-nowrap" asp-area="" asp-controller="Home" asp-action="Index"><i class="ci-home"></i>Trang chủ</a>
+                    </li>
+                    <li class="breadcrumb-item text-nowrap">
+                        <a asp-area="" asp-controller="KhachHang" asp-action="Index">Khách hàng</a>
+                    </li>
+                    <li class="breadcrumb-item text-nowrap active" aria-current="page">Hồ sơ địa chỉ</li>
+                </ol>
+            </nav>
+        </div>
+        <div class="order-lg-1 pe-lg-4 text-center text-lg-start">
+            <h1 class="h3 text-light mb-0">Hồ sơ địa chỉ</h1>
+        </div>
+    </div>
+</div>
+
+<div class="container pb-5 mb-2 mb-md-4">
+    <div class="row">
+        <!-- ASIDE -->
+        <aside class="col-lg-4 pt-4 pt-lg-0 pe-xl-5">
+            <div class="bg-white rounded-3 shadow-lg pt-1 mb-5 mb-lg-0">
+                <div class="d-md-flex justify-content-between align-items-center text-center text-md-start p-4">
+                    <div class="d-md-flex align-items-center">
+                        <div class="img-thumbnail rounded-circle position-relative flex-shrink-0 mx-auto mb-2 mx-md-0 mb-md-0" style="width:6.375rem;">
+                            <img class="rounded-circle" src="~/img/avatar.jpg" />
+                        </div>
+                        <div class="ps-md-3">
+                            <h3 class="fs-base mb-0">@hoVaTen</h3>
+                            <span class="text-accent fs-sm">@email</span>
+                        </div>
+                    </div>
+                    <a class="btn btn-primary d-lg-none mb-2 mt-3 mt-md-0" href="#account-menu" data-bs-toggle="collapse" aria-expanded="false">
+                        <i class="ci-menu me-2"></i>Hồ sơ khách hàng
+                    </a>
+                </div>
+                <div class="d-lg-block collapse" id="account-menu">
+                    <div class="bg-secondary px-4 py-3">
+                        <h3 class="fs-sm mb-0 text-muted">Quản lý</h3>
+                    </div>
+                    <ul class="list-unstyled mb-0">
+                        <li class="border-bottom mb-0">
+                            <a class="nav-link-style d-flex align-items-center px-4 py-3"
+                               asp-area="" asp-controller="KhachHang" asp-action="DonHangCuaToi">
+                                <i class="ci-bag opacity-60 me-2"></i>Đơn hàng
+                                <span class="fs-sm text-muted ms-auto">@soLuongDonHang</span>
+                            </a>
+                        </li>
+                        <li class="border-bottom mb-0">
+                            <a class="nav-link-style d-flex align-items-center px-4 py-3" href="#">
+                                <i class="ci-heart opacity-60 me-2"></i>Sản phẩm yêu thích<span class="fs-sm text-muted ms-auto">0</span>
+                            </a>
+                        </li>
+                    </ul>
+                        <div class="bg-secondary px-4 py-3">
+                            <h3 class="fs-sm mb-0 text-muted">Thiết lập tài khoản</h3>
+                        </div>
+                    <ul class="list-unstyled mb-0">
+                        <li class="border-bottom mb-0">
+                            <a class="nav-link-style d-flex align-items-center px-4 py-3" asp-area="" asp-controller="KhachHang" asp-action="Index">
+                                <i class="ci-user opacity-60 me-2"></i>Hồ sơ cá nhân
+                            </a>
+                        </li>
+                        <li class="border-bottom mb-0">
+                            <a class="nav-link-style d-flex align-items-center px-4 py-3 active"
+                               asp-area="" asp-controller="KhachHang" asp-action="DiaChi">
+                                <i class="ci-location opacity-60 me-2"></i>Hồ sơ địa chỉ
+                            </a>
+                        </li>
+                        <li class="d-lg-none border-top mb-0">
+                            <a class="nav-link-style d-flex align-items-center px-4 py-3" asp-area="" asp-controller="Home" asp-action="Logout">
+                                <i class="ci-sign-out opacity-60 me-2"></i>Đăng xuất
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </aside>
+
+        <!-- MAIN -->
+        <section class="col-lg-8">
+            <div class="d-flex justify-content-between align-items-center pt-lg-2 pb-4 pb-lg-4 mb-lg-3">
+                <div class="d-flex align-items-center">
+                    <label class="d-none d-lg-block fs-sm text-light text-nowrap opacity-75 me-2">Quản lý địa chỉ:</label>
+                    <label class="d-lg-none fs-sm text-nowrap opacity-75 me-2">Quản lý địa chỉ:</label>
+                </div>
+                <a class="btn btn-primary btn-sm d-none d-lg-inline-block" asp-area="" asp-controller="Home" asp-action="Logout">
+                    <i class="ci-sign-out me-2"></i>Đăng xuất
+                </a>
+            </div>
+
+            @if (TempData["ThongBao"] != null)
+            {
+                <div class="alert alert-success" role="alert">
+                    <i class="ci-check-circle me-2"></i>@TempData["ThongBao"]
+                </div>
+            }
+            @if (TempData["ThongBaoLoi"] != null)
+            {
+                <div class="alert alert-danger" role="alert">
+                    <i class="ci-close-circle me-2"></i>@TempData["ThongBaoLoi"]
+                </div>
+            }
+
+            <!-- THÊM ĐỊA CHỈ MỚI -->
+            <div class="card border-0 shadow-sm mb-4">
+                <div class="card-header bg-white">
+                    <h5 class="mb-0"><i class="ci-circle-plus me-2"></i>Thêm địa chỉ mới</h5>
+                </div>
+                <div class="card-body">
+                    <form asp-controller="KhachHang" asp-action="CreateDiaChi" method="post" class="row g-3" id="form-add-address">
+                        @Html.AntiForgeryToken()
+
+                        <div class="col-md-6">
+                            <label class="form-label">Họ và tên*</label>
+                            <input name="HoTen" class="form-control" required />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Số liên lạc*</label>
+                            <input name="DienThoai" class="form-control" required />
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Địa chỉ chi tiết*</label>
+                            <input name="DiaChiChiTiet" class="form-control" placeholder="Số nhà, đường, ..." required />
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="form-label">Tỉnh/TP*</label>
+                            <select class="form-select" id="TinhAdd" name="Tinh" required></select>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label">Quận/Huyện*</label>
+                            <select class="form-select" id="QuanAdd" name="Quan" required></select>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label">Phường/Xã*</label>
+                            <select class="form-select" id="PhuongAdd" name="Phuong" required></select>
+                        </div>
+
+                        <div class="col-12">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" name="MacDinh" id="MacDinhAdd">
+                                <label class="form-check-label" for="MacDinhAdd">Đặt làm địa chỉ mặc định</label>
+                            </div>
+                        </div>
+
+                        <div class="col-12">
+                            <button class="btn btn-primary"><i class="ci-save me-2"></i>Lưu địa chỉ</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- DANH SÁCH ĐỊA CHỈ -->
+            <div class="card border-0 shadow-sm">
+                <div class="card-header bg-white d-flex align-items-center justify-content-between">
+                    <h5 class="mb-0"><i class="ci-location me-2"></i>Địa chỉ của tôi</h5>
+                </div>
+                <div class="card-body">
+                    @if (Model == null || !Model.Any())
+                    {
+                        <div class="text-muted">Chưa có địa chỉ nào.</div>
+                    }
+                    else
+                    {
+                        <div class="vstack gap-3">
+                            @foreach (var a in Model)
+                            {
+                                <div class="border rounded p-3 @(a.ID == macDinhId ? "border-2 border-primary" : "")">
+                                    <div class="d-flex justify-content-between align-items-start">
+                                        <div>
+                                            <div class="form-check mb-2">
+                                                <input class="form-check-input" type="radio"
+                                                       name="diachi_macdinh"
+                                                @(a.ID == macDinhId ? "checked" : "")
+                                                       onclick="document.getElementById('frm-setdefault-@a.ID').submit();" />
+                                                <label class="form-check-label fw-semibold">
+                                                    @a.HoTen
+                                                    @if (a.ID == macDinhId)
+                                                    {
+                                                        <span class="badge bg-primary ms-2">Mặc định</span>
+                                                    }
+                                                </label>
+                                            </div>
+                                            <div class="small text-muted">
+                                                @a.DiaChiChiTiet, @(a.Phuong ?? ""), @(a.Quan ?? ""), @(a.Tinh ?? "")
+                                            </div>
+                                            <div class="small">📞 @a.DienThoai</div>
+                                        </div>
+                                        <div class="d-flex gap-2">
+                                            <button class="btn btn-outline-secondary btn-sm"
+                                                    data-bs-toggle="modal"
+                                                    data-bs-target="#editModal_@a.ID"
+                                                    data-id="@a.ID"
+                                                    data-tinh="@a.Tinh"
+                                                    data-quan="@a.Quan"
+                                                    data-phuong="@a.Phuong">
+                                                <i class="ci-edit me-1"></i>Chỉnh sửa
+                                            </button>
+                                            <form asp-controller="KhachHang" asp-action="DeleteDiaChi" method="post" class="d-inline" onsubmit="return confirm('Xóa địa chỉ này?');">
+                                                @Html.AntiForgeryToken()
+                                                <input type="hidden" name="id" value="@a.ID" />
+                                                <button class="btn btn-outline-danger btn-sm"><i class="ci-trash me-1"></i>Xóa</button>
+                                            </form>
+                                        </div>
+                                    </div>
+
+                                    <form id="frm-setdefault-@a.ID" asp-controller="KhachHang" asp-action="SetDefaultDiaChi" method="post" class="d-none">
+                                        @Html.AntiForgeryToken()
+                                        <input type="hidden" name="id" value="@a.ID" />
+                                    </form>
+                                </div>
+
+                                <!-- Modal Edit -->
+                                <div class="modal fade" id="editModal_@a.ID" tabindex="-1" aria-hidden="true">
+                                    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+                                        <div class="modal-content">
+                                            <div class="modal-header">
+                                                <h5 class="modal-title">Chỉnh sửa địa chỉ</h5>
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                            </div>
+                                            <form asp-controller="KhachHang" asp-action="EditDiaChi" method="post">
+                                                @Html.AntiForgeryToken()
+                                                <input type="hidden" name="id" value="@a.ID" />
+                                                <div class="modal-body">
+                                                    <div class="row g-3">
+                                                        <div class="col-md-6">
+                                                            <label class="form-label">Họ và tên*</label>
+                                                            <input name="HoTen" class="form-control" value="@a.HoTen" required />
+                                                        </div>
+                                                        <div class="col-md-6">
+                                                            <label class="form-label">Số liên lạc*</label>
+                                                            <input name="DienThoai" class="form-control" value="@a.DienThoai" required />
+                                                        </div>
+                                                        <div class="col-12">
+                                                            <label class="form-label">Địa chỉ chi tiết*</label>
+                                                            <input name="DiaChiChiTiet" class="form-control" value="@a.DiaChiChiTiet" required />
+                                                        </div>
+
+                                                        <div class="col-md-4">
+                                                            <label class="form-label">Tỉnh/TP*</label>
+                                                            <select class="form-select sel-tinh" name="Tinh" required></select>
+                                                        </div>
+                                                        <div class="col-md-4">
+                                                            <label class="form-label">Quận/Huyện*</label>
+                                                            <select class="form-select sel-quan" name="Quan" required></select>
+                                                        </div>
+                                                        <div class="col-md-4">
+                                                            <label class="form-label">Phường/Xã*</label>
+                                                            <select class="form-select sel-phuong" name="Phuong" required></select>
+                                                        </div>
+
+                                                        <div class="col-12">
+                                                            <div class="form-check">
+                                                                <input class="form-check-input" type="checkbox" name="MacDinh" id="MacDinh_@a.ID" @(a.ID == macDinhId ? "checked" : "")>
+                                                                <label class="form-check-label" for="MacDinh_@a.ID">Đặt làm địa chỉ mặc định</label>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="modal-footer">
+                                                    <button class="btn btn-primary" type="submit"><i class="ci-save me-2"></i>Lưu thay đổi</button>
+                                                    <button class="btn btn-secondary" type="button" data-bs-dismiss="modal">Đóng</button>
+                                                </div>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- /Modal Edit -->
+                            }
+                        </div>
+                    }
+                </div>
+            </div>
+        </section>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Dataset mẫu. Thay bằng dữ liệu thật khi có (API/JSON)
+        const DIAGIOI = {
+          "An Giang": {
+            "Long Xuyên": ["Mỹ Xuyên", "Bình Khánh", "Mỹ Long"],
+            "Châu Đốc": ["Vĩnh Mỹ", "Vĩnh Nguơn"]
+          },
+          "TP. Hồ Chí Minh": {
+            "Quận 1": ["Bến Nghé", "Bến Thành", "Cầu Ông Lãnh"],
+            "Quận 3": ["Võ Thị Sáu", "Phường 7"]
+          },
+          "Hà Nội": {
+            "Ba Đình": ["Điện Biên", "Kim Mã"],
+            "Cầu Giấy": ["Dịch Vọng", "Nghĩa Tân"]
+          }
+        };
+
+        function fillSelect(sel, arr, placeholder) {
+          sel.innerHTML = "";
+          const opt0 = document.createElement("option");
+          opt0.value = ""; opt0.textContent = placeholder || "Chọn";
+          sel.appendChild(opt0);
+          (arr || []).forEach(v => {
+            const o = document.createElement("option");
+            o.value = v; o.textContent = v;
+            sel.appendChild(o);
+          });
+        }
+
+        // Form thêm mới
+        const tinhAdd = document.getElementById("TinhAdd");
+        const quanAdd = document.getElementById("QuanAdd");
+        const phuongAdd = document.getElementById("PhuongAdd");
+
+        if (tinhAdd && quanAdd && phuongAdd) {
+          fillSelect(tinhAdd, Object.keys(DIAGIOI).sort(), "Chọn Tỉnh/TP");
+
+          tinhAdd.addEventListener("change", () => {
+            const t = tinhAdd.value;
+            if (!t || !DIAGIOI[t]) { fillSelect(quanAdd, [], "Chọn Quận/Huyện"); fillSelect(phuongAdd, [], "Chọn Phường/Xã"); return; }
+            fillSelect(quanAdd, Object.keys(DIAGIOI[t]).sort(), "Chọn Quận/Huyện");
+            fillSelect(phuongAdd, [], "Chọn Phường/Xã");
+          });
+
+          quanAdd.addEventListener("change", () => {
+            const t = tinhAdd.value, q = quanAdd.value;
+            if (!t || !q || !DIAGIOI[t] || !DIAGIOI[t][q]) { fillSelect(phuongAdd, [], "Chọn Phường/Xã"); return; }
+            fillSelect(phuongAdd, DIAGIOI[t][q].slice().sort(), "Chọn Phường/Xã");
+          });
+        }
+
+        // Cascade trong modal Edit
+        document.querySelectorAll('[id^="editModal_"]').forEach(modal => {
+          modal.addEventListener('show.bs.modal', (ev) => {
+            const btn = ev.relatedTarget;
+            const curTinh = btn?.getAttribute('data-tinh') || "";
+            const curQuan = btn?.getAttribute('data-quan') || "";
+            const curPhuong = btn?.getAttribute('data-phuong') || "";
+
+            const selTinh = modal.querySelector('.sel-tinh');
+            const selQuan = modal.querySelector('.sel-quan');
+            const selPhuong = modal.querySelector('.sel-phuong');
+
+            fillSelect(selTinh, Object.keys(DIAGIOI).sort(), "Chọn Tỉnh/TP");
+            selTinh.value = curTinh;
+
+            const quanList = curTinh && DIAGIOI[curTinh] ? Object.keys(DIAGIOI[curTinh]).sort() : [];
+            fillSelect(selQuan, quanList, "Chọn Quận/Huyện");
+            selQuan.value = curQuan;
+
+            const phuongList = (curTinh && curQuan && DIAGIOI[curTinh] && DIAGIOI[curTinh][curQuan]) ? DIAGIOI[curTinh][curQuan].slice().sort() : [];
+            fillSelect(selPhuong, phuongList, "Chọn Phường/Xã");
+            selPhuong.value = curPhuong;
+
+            selTinh.onchange = () => {
+              const t = selTinh.value;
+              const qList = t && DIAGIOI[t] ? Object.keys(DIAGIOI[t]).sort() : [];
+              fillSelect(selQuan, qList, "Chọn Quận/Huyện");
+              fillSelect(selPhuong, [], "Chọn Phường/Xã");
+            };
+            selQuan.onchange = () => {
+              const t = selTinh.value, q = selQuan.value;
+              const pList = (t && q && DIAGIOI[t] && DIAGIOI[t][q]) ? DIAGIOI[t][q].slice().sort() : [];
+              fillSelect(selPhuong, pList, "Chọn Phường/Xã");
+            };
+          });
+        });
+    </script>
+}

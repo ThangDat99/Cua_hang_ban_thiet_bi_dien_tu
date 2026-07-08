@@ -1,0 +1,33 @@
+﻿@model OnlineShop.Models.LoaiSanPham
+
+@{
+    ViewData["Title"] = "Sửa loại sản phẩm";
+}
+
+<div class="card">
+    <h5 class="card-header">@ViewData["Title"]</h5>
+    <div class="card-body">
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="ID" />
+            <div class="mb-3">
+                <label asp-for="TenLoai" class="control-label"></label>
+                <input asp-for="TenLoai" class="form-control" />
+                <span asp-validation-for="TenLoai" class="text-danger"></span>
+            </div><div class="mb-3">
+                <label asp-for="TenLoaiKhongDau" class="control-label"></label>
+                <input asp-for="TenLoaiKhongDau" class="form-control" placeholder="Bỏ trống sẽ tự động xử lý tên không dấu" />
+                <span asp-validation-for="TenLoaiKhongDau" class="text-danger"></span>
+            </div>
+            <div class="mb-0">
+                <button type="submit" class="btn btn-primary"><i class="fa-light fa-floppy-disk"></i> Cập nhật</button> hoặc <a asp-action="Index">Quay về danh sách</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,51 @@
+﻿@{
+    ViewData["Title"] = "Hoàn tất đặt hàng";
+    var checkUrl = (string)ViewBag.CheckUrl;
+    var redirectUrl = (string)ViewBag.RedirectUrl;
+}
+
+<div class="container pb-5 mb-sm-4">
+    <div class="pt-5">
+        <div class="card py-3 mt-sm-3">
+            <div class="card-body text-center">
+                <div class="mb-3">
+                    <div class="spinner-border" role="status" aria-hidden="true"></div>
+                </div>
+                <h2 class="h4 pb-2">Cảm ơn bạn đã đặt hàng!</h2>
+                <p class="fs-sm mb-1">Chúng tôi đang chờ xác nhận thanh toán / duyệt đơn.</p>
+                <p class="fs-sm">Trang sẽ tự động chuyển khi đơn được xác nhận.</p>
+
+                <div class="mt-4 d-flex justify-content-center gap-2">
+                    <a class="btn btn-danger me-2" asp-area="" asp-controller="Home" asp-action="Index">
+                        <i class="ci-cart me-2"></i>Tiếp tục mua hàng
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        (function(){
+          const CHECK_URL = "@checkUrl";
+          const REDIRECT  = "@redirectUrl";
+
+          async function ping(){
+            try{
+              const res = await fetch(CHECK_URL, { cache: 'no-store' });
+              if(!res.ok) return;
+              const data = await res.json();
+              if (data && data.statusId >= 2){
+                window.location.href = REDIRECT;
+              }
+            }catch(e){  }
+          }
+
+          ping();
+          const timer = setInterval(ping, 3000);
+
+          window.addEventListener('beforeunload', ()=> clearInterval(timer));
+        })();
+    </script>
+}

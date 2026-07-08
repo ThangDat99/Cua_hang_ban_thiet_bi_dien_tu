@@ -1,0 +1,217 @@
+﻿@{
+    ViewData["Title"] = "Đơn hàng";
+}
+@section Styles {
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.8/css/dataTables.bootstrap5.min.css" />
+    <link rel="stylesheet" href="https://cdn.datatables.net/buttons/2.4.2/css/buttons.bootstrap5.min.css" />
+}
+
+<div class="card">
+    <h5 class="card-header">@ViewData["Title"]</h5>
+    <div class="card-body">
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <a asp-action="Create" class="btn btn-success">
+                    <i class="fa-light fa-plus"></i> Thêm mới
+                </a>
+            </div>
+            <div class="col-md-6 text-end">
+                <div id="export-buttons"></div>
+            </div>
+        </div>
+
+        <table id="datatable" class="table table-sm table-hover table-striped table-bordered mb-0" width="100%">
+            <thead>
+                <tr>
+                    <th width="4%">STT</th>
+                    <th name="MaDonHang" width="8%">Mã ĐH</th>
+                    <th name="MaKhachHang" width="6%">Mã KH</th>
+                    <th name="TenKhachHang">Khách hàng</th>
+                    <th name="DienThoai" width="8%">SĐT</th>
+                    <th name="NgayDatHang" width="10%">Ngày đặt</th>
+                    <th name="PTTT" width="10%">PTTT</th>
+                    <th width="10%">Xem chi tiết</th>
+                    <th name="TrangThai">Trạng thái</th>
+                    <th name="TongTien" width="10%" class="text-end">Tổng tiền</th>
+                    <th width="10%">Thao tác</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Modal dùng chung -->
+<div class="modal fade" id="modalDonHang" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalDonHangTitle">Chi tiết đơn hàng</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="modalDonHangBody"></div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://cdn.datatables.net/1.13.8/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.8/js/dataTables.bootstrap5.min.js"></script>
+    <script src="https://cdn.datatables.net/buttons/2.4.2/js/dataTables.buttons.min.js"></script>
+    <script src="https://cdn.datatables.net/buttons/2.4.2/js/buttons.bootstrap5.min.js"></script>
+    <script src="https://cdn.datatables.net/buttons/2.4.2/js/buttons.html5.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+
+    <script>
+        var dhCache = {};
+        var table = $('#datatable').DataTable({
+          language: {
+            processing: 'Đang xử lý...',
+            lengthMenu: 'Hiển thị _MENU_ dòng',
+            zeroRecords: 'Không tìm thấy dòng nào phù hợp',
+            info: 'Đang xem _START_ đến _END_ trong tổng số _TOTAL_ dòng',
+            infoEmpty: 'Đang xem 0 đến 0 trong tổng số 0 dòng',
+            emptyTable: 'Không có dữ liệu',
+            infoFiltered: '(được lọc từ _MAX_ dòng)',
+            search: 'Tìm kiếm:',
+            paginate: {
+                    first: '<i class="fa-duotone fa-arrow-left-to-line"></i>',
+                    last: '<i class="fa-duotone fa-arrow-right-to-line"></i>',
+                    next: '<i class="fa-duotone fa-arrow-right"></i>',
+                    previous: '<i class="fa-duotone fa-arrow-left"></i>'
+                },
+                buttons: {
+                    excel: '<i class="fa-duotone fa-file-excel"></i> Xuất Excel',
+                    copy: '<i class="fa-duotone fa-clipboard"></i> Sao chép',
+                    copyTitle: 'Đã sao chép',
+                    copySuccess: {
+                        _: 'Đã sao chép %d dòng vào bộ nhớ tạm.',
+                        1: 'Đã sao chép 1 dòng vào bộ nhớ tạm.'
+                    }
+                }
+          },
+
+          processing: true,
+          serverSide: true,
+          searching: true,  
+          orderMulti: false,
+
+          ajax: {
+            url: '@Url.Action("Index_LoadData", "DonHang", new { Area = "Admin" })',
+            type: 'POST',
+            dataType: 'json'
+          },
+
+          order: [[5, 'desc'], [1, 'desc']],
+
+          columnDefs: [
+            { targets: [0,1,2,6,7,10], className: 'text-center' }, 
+            { targets: [9], className: 'text-end' }   
+          ],
+
+          columns: [
+            { // STT
+              data: null, name: null, orderable: false,
+              render: function (data, type, row, meta) {
+                return meta.row + meta.settings._iDisplayStart + 1;
+              }
+            },
+            { data: 'MaDonHang',   name: 'MaDonHang' },
+            { data: 'MaKhachHang', name: 'MaKhachHang' },
+            { data: 'TenKhachHang',name: 'TenKhachHang' },
+            { data: 'DienThoai',   name: 'DienThoai' },
+            { data: 'NgayDatHang', name: 'NgayDatHang' },
+            {
+              data: 'PTTT', name: 'PTTT',
+              render: function (val) {
+                var badge = (val === 'Chuyển khoản') ? 'bg-info' : 'bg-warning';
+                return '<span class="badge ' + badge + '">' + val + '</span>';
+              }
+            },
+            {
+              data: null, orderable:false, searchable:false,
+              render: row => `<button class="btn btn-sm btn-outline-info btn-xem" data-id="${row.ID}">
+                          <i class="fa-light fa-eye"></i> Xem
+                        </button>`
+            },
+            { data: 'TrangThai', name: 'TrangThai' },
+            {
+              data: 'TongTien', name: 'TongTien',
+              render: $.fn.dataTable.render.number('.', ',', 0, '')
+            },
+            {
+              data: null, orderable: false, searchable: false,
+              render: function (row) {
+                return '' +
+                  '<a class="btn btn-sm btn-outline-info me-1" href="/Admin/DonHang/Edit/' + row.ID + '">Sửa</a>' +
+                  '<a class="btn btn-sm btn-outline-danger" href="/Admin/DonHang/Delete/' + row.ID + '">Xóa</a>';
+              }
+            }
+          ],
+              rowCallback: function(row, data){
+          dhCache[data.ID] = data; // cache theo ID
+        },
+          buttons: [
+            { extend: 'excelHtml5', title: null, filename: 'DanhSachDonHang' },
+            { extend: 'copyHtml5',  title: null }
+          ],
+
+          initComplete: function () {
+            table.buttons().container().appendTo('#export-buttons');
+            $('#export-buttons .btn').removeClass('btn-secondary').addClass('btn-info');
+            $('#datatable').wrap('<div class="table-responsive"></div>');
+          }
+        });
+              function buildDetailHtml(dh){
+          const header = `
+            <div class="mb-3">
+              <strong>Khách hàng:</strong> ${dh.TenKhachHang}<br/>
+              <strong>Điện thoại:</strong> ${dh.DienThoai}<br/>
+              <strong>Mã đơn:</strong> #${dh.MaDonHang}<br/>
+              <strong>Ngày đặt:</strong> ${dh.NgayDatHang}<br/>
+              <strong>Phương thức thanh toán:</strong> ${dh.PTTT}
+            </div>`;
+
+          const rows = (dh.ChiTiet || []).map(ct => `
+            <tr>
+              <td style="width:72px"><img src="/uploads/${ct.HinhAnh || 'no-image.png'}" width="60" class="img-thumbnail"/></td>
+              <td>${ct.TenSanPham}</td>
+              <td class="text-center">${ct.SoLuong}</td>
+              <td class="text-end">${Number(ct.DonGia).toLocaleString('vi-VN')}</td>
+              <td class="text-end">${Number(ct.ThanhTien).toLocaleString('vi-VN')}</td>
+            </tr>`).join('');
+
+          const table = `
+            <div class="table-responsive">
+              <table class="table table-sm table-striped align-middle">
+                <thead>
+                  <tr>
+                    <th>Hình</th><th>Sản phẩm</th>
+                    <th class="text-center">SL</th>
+                    <th class="text-end">Đơn giá</th>
+                    <th class="text-end">Thành tiền</th>
+                  </tr>
+                </thead>
+                <tbody>${rows}</tbody>
+                <tfoot>
+                  <tr>
+                    <th colspan="4" class="text-end">Tổng tiền:</th>
+                    <th class="text-end">${Number(dh.TongTien).toLocaleString('vi-VN')}</th>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>`;
+
+          return header + table;
+        }
+
+        // Mở modal và đổ chi tiết từ cache
+        $(document).on('click', '.btn-xem', function(){
+          const id = $(this).data('id');
+          const dh = dhCache[id];
+          $('#modalDonHangTitle').text('Đơn hàng #' + (dh?.MaDonHang || String(id).padStart(8,'0')));
+          $('#modalDonHangBody').html(dh ? buildDetailHtml(dh) : '<div class="text-danger">Không có dữ liệu.</div>');
+          $('#modalDonHang').modal('show');
+        });
+    </script>
+}

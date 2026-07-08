@@ -1,0 +1,223 @@
+﻿@inject Microsoft.AspNetCore.Http.IHttpContextAccessor _httpContextAccessor;
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<!-- SEO Meta Tags -->
+	<meta name="description" content="" />
+	<meta name="keywords" content="" />
+	<meta name="author" content="" />
+	<!-- Viewport -->
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<meta name="theme-color" content="#ffffff" />
+	<title>@ViewData["Title"] - OnlineShop</title>
+	<!-- Favicon and Touch Icons -->
+	<link rel="apple-touch-icon" sizes="180x180" href="~/img/apple-touch-icon.png" />
+	<link rel="icon" type="image/png" sizes="32x32" href="~/img/favicon-32x32.png" />
+	<link rel="icon" type="image/png" sizes="16x16" href="~/img/favicon-16x16.png" />
+	<!-- CSS -->
+	<link rel="stylesheet" media="screen" href="~/vendor/simplebar/simplebar.min.css" />
+	<link rel="stylesheet" media="screen" href="~/vendor/tiny-slider/tiny-slider.css" />
+	<link rel="stylesheet" media="screen" href="~/vendor/nouislider/nouislider.min.css" />
+	<link rel="stylesheet" media="screen" href="~/vendor/drift-zoom/drift-basic.min.css" />
+	<link rel="stylesheet" media="screen" href="~/vendor/lightgallery/lightgallery-bundle.min.css" />
+	<link rel="stylesheet" media="screen" href="~/css/theme.min.css" />
+	@await RenderSectionAsync("Styles", required: false)
+</head>
+<body class="handheld-toolbar-enabled">
+	<main class="page-wrapper">
+		<header class="shadow-sm">
+			<div class="navbar-sticky bg-light">
+				<div class="navbar navbar-expand-lg navbar-light">
+					<div class="container">
+						<a class="navbar-brand d-none d-sm-block flex-shrink-0" asp-area="" asp-controller="Home" asp-action="Index">
+							<img src="~/img/logo-dark.png" width="142" />
+						</a>
+						<a class="navbar-brand d-sm-none flex-shrink-0 me-2" asp-area="" asp-controller="Home" asp-action="Index">
+							<img src="~/img/logo-icon.png" width="74" />
+						</a>
+						<form asp-controller="SanPham" asp-action="Tim" method="get"
+							  class="input-group d-none d-lg-flex mx-4 position-relative">
+							<input name="q" class="form-control rounded-end pe-5" type="search"
+								   placeholder="Tìm sản phẩm, hãng, loại…"
+								   value="@Context.Request.Query["q"]" autocomplete="off" id="searchBox" />
+							<button class="btn btn-link position-absolute top-50 end-0 translate-middle-y me-3 p-0"
+									type="submit" aria-label="Tìm kiếm">
+								<i class="ci-search text-muted fs-base"></i>
+							</button>
+
+							<div id="suggestBox" class="dropdown-menu w-100 mt-1"></div>
+						</form>
+						<div class="navbar-toolbar d-flex flex-shrink-0 align-items-center">
+							<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+								<span class="navbar-toggler-icon"></span>
+							</button>
+							<a class="navbar-tool navbar-stuck-toggler" href="#menu">
+								<span class="navbar-tool-tooltip">Mở rộng menu</span>
+								<div class="navbar-tool-icon-box"><i class="navbar-tool-icon ci-menu"></i></div>
+							</a>
+							@if (!_httpContextAccessor.HttpContext!.User.Identity!.IsAuthenticated)
+							{
+								<a class="navbar-tool ms-1 ms-lg-0 me-n1 me-lg-2" asp-area="" asp-controller="Home" asp-action="Login">
+									<div class="navbar-tool-icon-box"><i class="navbar-tool-icon ci-user"></i></div>
+									<div class="navbar-tool-text ms-n3">Đăng nhập</div>
+								</a>
+							}
+							else
+							{
+								<a class="navbar-tool ms-1 ms-lg-0 me-n1 me-lg-2" asp-area="" asp-controller="KhachHang" asp-action="Index">
+									<div class="navbar-tool-icon-box"><i class="navbar-tool-icon ci-user"></i></div>
+									<div class="navbar-tool-text ms-n3">
+										<small>Xin chào</small>
+										@_httpContextAccessor.HttpContext.User.Claims.FirstOrDefault(c => c.Type == "HoVaTen")?.Value
+									</div>
+								</a>
+							}
+							@await Component.InvokeAsync("GioHang")
+						</div>
+					</div>
+				</div>
+				<div class="navbar navbar-expand-lg navbar-light navbar-stuck-menu mt-n2 pt-0 pb-2">
+					<div class="container">
+						<div class="collapse navbar-collapse" id="navbarCollapse">
+							<div class="input-group d-lg-none my-3">
+								<i class="ci-search position-absolute top-50 start-0 translate-middle-y text-muted fs-base ms-3"></i>
+								<input class="form-control rounded-start" type="text" placeholder="Tìm kiếm" />
+							</div>
+							<ul class="navbar-nav">
+								<li class="nav-item">
+									<a class="nav-link ps-lg-0" asp-area="" asp-controller="Home" asp-action="Index">
+										<i class="ci-home me-2"></i>Trang chủ
+									</a>
+								</li>
+							</ul>
+							<ul class="navbar-nav">
+								<li class="nav-item dropdown">
+									<a class="nav-link dropdown-toggle" asp-area="" asp-controller="SanPham" asp-action="Index" data-bs-toggle="dropdown" data-bs-auto-close="outside">
+										<i class="ci-gift me-2"></i>Sản phẩm
+									</a>
+									<ul class="dropdown-menu">
+										<li>
+											<a class="dropdown-item" asp-area="" asp-controller="SanPham" asp-action="PhanLoai" asp-route-tenLoai="dien-thoai">
+												Điện thoại
+											</a>
+										</li>
+										<li>
+											<a class="dropdown-item" asp-area="" asp-controller="SanPham" asp-action="PhanLoai" asp-route-tenLoai="may-tinh-bang">
+												Máy tính bảng
+											</a>
+										</li>
+										<li>
+											<a class="dropdown-item" asp-area="" asp-controller="SanPham" asp-action="PhanLoai" asp-route-tenLoai="may-tinh-xach-tay">
+												Máy tính xách tay
+											</a>
+										</li>
+										<li>
+											<a class="dropdown-item" asp-area="" asp-controller="SanPham" asp-action="Index">
+												Tất cả sản phẩm
+											</a>
+										</li>
+									</ul>
+								</li>
+
+								<li class="nav-item">
+									<a class="nav-link" asp-area="" asp-controller="Contact" asp-action="Index"><i class="ci-support me-2"></i>Liên hệ</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header>
+		@RenderBody()
+	</main>
+	<footer class="footer bg-dark">
+		<div class="pt-5 bg-darker">
+			<div class="container">
+				<div class="row pb-2">
+					<div class="col-md-6 text-center text-md-start mb-4">
+						<div class="text-nowrap mb-4">
+							<a class="d-inline-block align-middle mt-n1 me-3" href="#"><img class="d-block" src="~/img/footer-logo-light.png" width="117" /></a>
+						</div>
+						<div class="widget widget-links widget-light">
+							<ul class="widget-list d-flex flex-wrap justify-content-center justify-content-md-start">
+								<li class="widget-list-item me-4"><a class="widget-list-link" asp-area="" asp-controller="Home" asp-action="Index">Trang chủ</a></li>
+								<li class="widget-list-item me-4"><a class="widget-list-link" asp-area="" asp-controller="SanPham" asp-action="Index">Sản phẩm</a></li>
+								<li class="widget-list-item me-4"><a class="widget-list-link" asp-area="" asp-controller="LienHe" asp-action="Index">Liên hệ</a></li>
+							</ul>
+						</div>
+					</div>
+					<div class="col-md-6 text-center text-md-end mb-4">
+						<div class="mb-3">
+							<a class="btn-social bs-light bs-twitter ms-2 mb-2" target="_blank" href="https://x.com/ThangDat09"><i class="ci-twitter"></i></a>
+							<a class="btn-social bs-light bs-facebook ms-2 mb-2" target="_blank" href="https://www.facebook.com/thangdatt"><i class="ci-facebook"></i></a>
+							<a class="btn-social bs-light bs-instagram ms-2 mb-2" target="_blank" href="https://www.instagram.com/tuiten_datt/"><i class="ci-instagram"></i></a>
+							<a class="btn-social bs-light bs-youtube ms-2 mb-2" target="_blank" href="https://www.youtube.com/"><i class="ci-youtube"></i></a>
+						</div>
+					</div>
+				</div>
+
+				<div class="pb-4 fs-xs text-light opacity-50 text-center text-md-start">Bản quyền © 2025 bởi Nguyễn Thắng Đạt.</div>
+			</div>
+		</div>
+	</footer>
+	<a class="btn-scroll-top" href="#top" data-scroll>
+		<span class="btn-scroll-top-tooltip text-muted fs-sm me-2">Top</span>
+		<i class="btn-scroll-top-icon ci-arrow-up"></i>
+	</a>
+	<script src="~/lib/jquery/jquery.min.js"></script>
+	<script src="~/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+	<script src="~/vendor/simplebar/simplebar.min.js"></script>
+	<script src="~/vendor/tiny-slider/tiny-slider.js"></script>
+	<script src="~/vendor/smooth-scroll/smooth-scroll.polyfills.min.js"></script>
+	<script src="~/vendor/nouislider/nouislider.min.js"></script>
+	<script src="~/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+	<script src="~/vendor/shufflejs/shuffle.min.js"></script>
+	<script src="~/vendor/lightgallery/lightgallery.min.js"></script>
+	<script src="~/vendor/lightgallery/plugins/fullscreen/lg-fullscreen.min.js"></script>
+	<script src="~/vendor/lightgallery/plugins/zoom/lg-zoom.min.js"></script>
+	<script src="~/vendor/lightgallery/plugins/video/lg-video.min.js"></script>
+	<script src="~/vendor/drift-zoom/Drift.min.js"></script>
+	<script src="~/js/theme.min.js"></script>
+	<script>
+		(() => {
+		  const box = document.getElementById('searchBox');
+		  const menu = document.getElementById('suggestBox');
+		  if (!box || !menu) return;
+
+		  let timer;
+		  box.addEventListener('input', function () {
+			const term = this.value.trim();
+			clearTimeout(timer);
+
+			if (term.length < 2) { menu.classList.remove('show'); return; }
+
+			timer = setTimeout(() => {
+			  fetch(`@Url.Action("Suggest", "SanPham")?term=${encodeURIComponent(term)}`)
+				.then(r => r.json())
+				.then(items => {
+				  if (!items || items.length === 0) { menu.classList.remove('show'); return; }
+				  menu.innerHTML = items.map(i => `
+					<a class="dropdown-item d-flex align-items-center" href="/SanPham/Details/${i.id}">
+					  <img src="/uploads/${i.image ?? 'no-image.png'}" width="36" class="rounded me-2" />
+					  <div>
+						<div>${i.text}</div>
+						<div class="small text-muted">${Number(i.price).toLocaleString('vi-VN')}đ</div>
+					  </div>
+					</a>
+				  `).join('');
+				  menu.classList.add('show');
+				})
+				.catch(() => menu.classList.remove('show'));
+			}, 200);
+		  });
+
+		  document.addEventListener('click', (e) => {
+			if (!menu.contains(e.target) && e.target !== box) menu.classList.remove('show');
+		  });
+		})();
+	</script>
+
+	@await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

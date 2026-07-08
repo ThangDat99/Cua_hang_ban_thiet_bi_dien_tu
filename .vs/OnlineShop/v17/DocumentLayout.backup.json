@@ -1,0 +1,913 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ASP.Net\\OnlineShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\models\\chuyenkhoanvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\models\\chuyenkhoanvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\onlineshop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\onlineshop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\models\\shopdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\models\\shopdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\models\\nguoidung_diachi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\models\\nguoidung_diachi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\models\\mailinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\models\\mailinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\areas\\admin\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\areas\\admin\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\areas\\admin\\controllers\\loaisanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\areas\\admin\\controllers\\loaisanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\areas\\admin\\views\\sanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\areas\\admin\\views\\sanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\areas\\admin\\views\\donhang\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\areas\\admin\\views\\donhang\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\views\\sanpham\\phanloai.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\views\\sanpham\\phanloai.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\views\\sanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\views\\sanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\views\\sanpham\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\views\\sanpham\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\views\\sanpham\\tim.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\views\\sanpham\\tim.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\controllers\\giohangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\controllers\\giohangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\process\\giohanglogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\process\\giohanglogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\views\\giohang\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\views\\giohang\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\views\\giohang\\giohangrong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\views\\giohang\\giohangrong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\views\\khachhang\\donhangcuatoi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\views\\khachhang\\donhangcuatoi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\areas\\admin\\controllers\\donhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\areas\\admin\\controllers\\donhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\areas\\admin\\views\\donhang\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\areas\\admin\\views\\donhang\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\views\\home\\forbidden.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\views\\home\\forbidden.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\emails\\dathangthanhcong.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\emails\\dathangthanhcong.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\process\\mail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\process\\mail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\process\\imail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\process\\imail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\views\\khachhang\\dathang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\views\\khachhang\\dathang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\views\\khachhang\\chuyenkhoan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\views\\khachhang\\chuyenkhoan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\views\\khachhang\\checktrangthaidonhang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\views\\khachhang\\checktrangthaidonhang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\views\\khachhang\\diachi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\views\\khachhang\\diachi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\areas\\admin\\views\\donhang\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\areas\\admin\\views\\donhang\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\views\\khachhang\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\views\\khachhang\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\views\\contact\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\views\\contact\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\services\\vietqrservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\services\\vietqrservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\areas\\admin\\views\\nguoidung\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\areas\\admin\\views\\nguoidung\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\areas\\admin\\controllers\\thongkecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\areas\\admin\\controllers\\thongkecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\areas\\admin\\views\\sanpham\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\areas\\admin\\views\\sanpham\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\areas\\admin\\views\\nguoidung\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\areas\\admin\\views\\nguoidung\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\areas\\admin\\controllers\\hangsanxuatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\areas\\admin\\controllers\\hangsanxuatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\areas\\admin\\views\\thongke\\doanhthu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\areas\\admin\\views\\thongke\\doanhthu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\areas\\admin\\views\\sanpham\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\areas\\admin\\views\\sanpham\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\areas\\admin\\views\\sanpham\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\areas\\admin\\views\\sanpham\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\areas\\admin\\views\\trangthai\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\areas\\admin\\views\\trangthai\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\areas\\admin\\views\\loaisanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\areas\\admin\\views\\loaisanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\areas\\admin\\views\\hangsanxuat\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\areas\\admin\\views\\hangsanxuat\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\areas\\admin\\controllers\\trangthaicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\areas\\admin\\controllers\\trangthaicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|d:\\asp.net\\onlineshop\\onlineshop\\migrations\\20251122063345_add_phuongthucthanhtoan_to_donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACD7A653-7D57-4552-9C69-80C4CD8C5DBB}|OnlineShop\\OnlineShop.csproj|solutionrelative:onlineshop\\migrations\\20251122063345_add_phuongthucthanhtoan_to_donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PhanLoai.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\SanPham\\PhanLoai.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Views\\SanPham\\PhanLoai.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\SanPham\\PhanLoai.cshtml",
+              "RelativeToolTip": "OnlineShop\\Views\\SanPham\\PhanLoai.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAgwD8AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T14:26:02.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NguoiDung_DiaChi.cs",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Models\\NguoiDung_DiaChi.cs",
+              "RelativeDocumentMoniker": "OnlineShop\\Models\\NguoiDung_DiaChi.cs",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Models\\NguoiDung_DiaChi.cs",
+              "RelativeToolTip": "OnlineShop\\Models\\NguoiDung_DiaChi.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwCgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T15:01:05.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MailInfo.cs",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Models\\MailInfo.cs",
+              "RelativeDocumentMoniker": "OnlineShop\\Models\\MailInfo.cs",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Models\\MailInfo.cs",
+              "RelativeToolTip": "OnlineShop\\Models\\MailInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:49:24.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChuyenKhoanVM.cs",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Models\\ChuyenKhoanVM.cs",
+              "RelativeDocumentMoniker": "OnlineShop\\Models\\ChuyenKhoanVM.cs",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Models\\ChuyenKhoanVM.cs",
+              "RelativeToolTip": "OnlineShop\\Models\\ChuyenKhoanVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T04:02:17.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ShopDBContext.cs",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Models\\ShopDBContext.cs",
+              "RelativeDocumentMoniker": "OnlineShop\\Models\\ShopDBContext.cs",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Models\\ShopDBContext.cs",
+              "RelativeToolTip": "OnlineShop\\Models\\ShopDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T12:50:13.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OnlineShop.csproj",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\OnlineShop.csproj",
+              "RelativeDocumentMoniker": "OnlineShop\\OnlineShop.csproj",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\OnlineShop.csproj",
+              "RelativeToolTip": "OnlineShop\\OnlineShop.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-22T03:58:52.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Tim.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\SanPham\\Tim.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Views\\SanPham\\Tim.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\SanPham\\Tim.cshtml",
+              "RelativeToolTip": "OnlineShop\\Views\\SanPham\\Tim.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwDUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T16:25:32.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "OnlineShop\\Controllers\\ContactController.cs",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "OnlineShop\\Controllers\\ContactController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:40:54.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "KhachHangController.cs",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Controllers\\KhachHangController.cs",
+              "RelativeDocumentMoniker": "OnlineShop\\Controllers\\KhachHangController.cs",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Controllers\\KhachHangController.cs",
+              "RelativeToolTip": "OnlineShop\\Controllers\\KhachHangController.cs",
+              "ViewState": "AgIAAMUBAAAAAAAAAAAgwPIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T15:30:46.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SanPhamController.cs",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Controllers\\SanPhamController.cs",
+              "RelativeDocumentMoniker": "OnlineShop\\Areas\\Admin\\Controllers\\SanPhamController.cs",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Controllers\\SanPhamController.cs",
+              "RelativeToolTip": "OnlineShop\\Areas\\Admin\\Controllers\\SanPhamController.cs",
+              "ViewState": "AgIAADABAAAAAAAAAAAcwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T09:04:50.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\appsettings.json",
+              "RelativeDocumentMoniker": "OnlineShop\\appsettings.json",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\appsettings.json",
+              "RelativeToolTip": "OnlineShop\\appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-16T13:44:34.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\DonHang\\Index.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Areas\\Admin\\Views\\DonHang\\Index.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\DonHang\\Index.cshtml",
+              "RelativeToolTip": "OnlineShop\\Areas\\Admin\\Views\\DonHang\\Index.cshtml",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAYwH4AAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T12:14:19.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\SanPham\\Index.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Areas\\Admin\\Views\\SanPham\\Index.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\SanPham\\Index.cshtml",
+              "RelativeToolTip": "OnlineShop\\Areas\\Admin\\Views\\SanPham\\Index.cshtml",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAAAI4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T17:01:36.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoaiSanPhamController.cs",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Controllers\\LoaiSanPhamController.cs",
+              "RelativeDocumentMoniker": "OnlineShop\\Areas\\Admin\\Controllers\\LoaiSanPhamController.cs",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Controllers\\LoaiSanPhamController.cs",
+              "RelativeToolTip": "OnlineShop\\Areas\\Admin\\Controllers\\LoaiSanPhamController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T09:04:44.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "GioHangRong.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\GioHang\\GioHangRong.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Views\\GioHang\\GioHangRong.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\GioHang\\GioHangRong.cshtml",
+              "RelativeToolTip": "OnlineShop\\Views\\GioHang\\GioHangRong.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T13:19:23.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "OnlineShop\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T01:10:45.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "OnlineShop\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAANsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T15:12:49.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GioHangController.cs",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Controllers\\GioHangController.cs",
+              "RelativeDocumentMoniker": "OnlineShop\\Controllers\\GioHangController.cs",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Controllers\\GioHangController.cs",
+              "RelativeToolTip": "OnlineShop\\Controllers\\GioHangController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAuwDoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:15:24.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SanPhamController.cs",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Controllers\\SanPhamController.cs",
+              "RelativeDocumentMoniker": "OnlineShop\\Controllers\\SanPhamController.cs",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Controllers\\SanPhamController.cs",
+              "RelativeToolTip": "OnlineShop\\Controllers\\SanPhamController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T14:21:08.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GioHangLogic.cs",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Process\\GioHangLogic.cs",
+              "RelativeDocumentMoniker": "OnlineShop\\Process\\GioHangLogic.cs",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Process\\GioHangLogic.cs",
+              "RelativeToolTip": "OnlineShop\\Process\\GioHangLogic.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAQwK0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:10:56.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\SanPham\\Detail.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Views\\SanPham\\Detail.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\SanPham\\Detail.cshtml",
+              "RelativeToolTip": "OnlineShop\\Views\\SanPham\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T14:27:58.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\SanPham\\Index.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Views\\SanPham\\Index.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\SanPham\\Index.cshtml",
+              "RelativeToolTip": "OnlineShop\\Views\\SanPham\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T16:56:38.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "OnlineShop\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "OnlineShop\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T14:32:00.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\GioHang\\Index.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Views\\GioHang\\Index.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\GioHang\\Index.cshtml",
+              "RelativeToolTip": "OnlineShop\\Views\\GioHang\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T13:17:37.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DonHangController.cs",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Controllers\\DonHangController.cs",
+              "RelativeDocumentMoniker": "OnlineShop\\Areas\\Admin\\Controllers\\DonHangController.cs",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Controllers\\DonHangController.cs",
+              "RelativeToolTip": "OnlineShop\\Areas\\Admin\\Controllers\\DonHangController.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAIAwwEUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T12:19:43.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "OnlineShop\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T09:44:34.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DonHangCuaToi.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\KhachHang\\DonHangCuaToi.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Views\\KhachHang\\DonHangCuaToi.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\KhachHang\\DonHangCuaToi.cshtml",
+              "RelativeToolTip": "OnlineShop\\Views\\KhachHang\\DonHangCuaToi.cshtml",
+              "ViewState": "AgIAANgAAAAAAAAAAAAnwOgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T15:36:43.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\DonHang\\Edit.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Areas\\Admin\\Views\\DonHang\\Edit.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\DonHang\\Edit.cshtml",
+              "RelativeToolTip": "OnlineShop\\Areas\\Admin\\Views\\DonHang\\Edit.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T06:45:11.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "OnlineShop\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T00:43:53.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Program.cs",
+              "RelativeDocumentMoniker": "OnlineShop\\Program.cs",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Program.cs",
+              "RelativeToolTip": "OnlineShop\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA4AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:10:32.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Forbidden.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\Home\\Forbidden.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Views\\Home\\Forbidden.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\Home\\Forbidden.cshtml",
+              "RelativeToolTip": "OnlineShop\\Views\\Home\\Forbidden.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T09:29:38.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DatHangThanhCong.html",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Emails\\DatHangThanhCong.html",
+              "RelativeDocumentMoniker": "OnlineShop\\Emails\\DatHangThanhCong.html",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Emails\\DatHangThanhCong.html",
+              "RelativeToolTip": "OnlineShop\\Emails\\DatHangThanhCong.html",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-24T13:47:46.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Mail.cs",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Process\\Mail.cs",
+              "RelativeDocumentMoniker": "OnlineShop\\Process\\Mail.cs",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Process\\Mail.cs",
+              "RelativeToolTip": "OnlineShop\\Process\\Mail.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAswC0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:51:50.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DatHang.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\KhachHang\\DatHang.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Views\\KhachHang\\DatHang.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\KhachHang\\DatHang.cshtml",
+              "RelativeToolTip": "OnlineShop\\Views\\KhachHang\\DatHang.cshtml",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwNYAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T14:18:23.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "DiaChi.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\KhachHang\\DiaChi.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Views\\KhachHang\\DiaChi.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\KhachHang\\DiaChi.cshtml",
+              "RelativeToolTip": "OnlineShop\\Views\\KhachHang\\DiaChi.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAEIAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T15:16:06.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ChuyenKhoan.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\KhachHang\\ChuyenKhoan.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Views\\KhachHang\\ChuyenKhoan.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\KhachHang\\ChuyenKhoan.cshtml",
+              "RelativeToolTip": "OnlineShop\\Views\\KhachHang\\ChuyenKhoan.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T03:19:18.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CheckTrangThaiDonHang.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\KhachHang\\CheckTrangThaiDonHang.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Views\\KhachHang\\CheckTrangThaiDonHang.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\KhachHang\\CheckTrangThaiDonHang.cshtml",
+              "RelativeToolTip": "OnlineShop\\Views\\KhachHang\\CheckTrangThaiDonHang.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T06:01:38.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IMail.cs",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Process\\IMail.cs",
+              "RelativeDocumentMoniker": "OnlineShop\\Process\\IMail.cs",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Process\\IMail.cs",
+              "RelativeToolTip": "OnlineShop\\Process\\IMail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T13:51:05.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\DonHang\\Delete.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Areas\\Admin\\Views\\DonHang\\Delete.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\DonHang\\Delete.cshtml",
+              "RelativeToolTip": "OnlineShop\\Areas\\Admin\\Views\\DonHang\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwBIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T12:58:07.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\KhachHang\\Index.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Views\\KhachHang\\Index.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\KhachHang\\Index.cshtml",
+              "RelativeToolTip": "OnlineShop\\Views\\KhachHang\\Index.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEEAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T15:10:11.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "VietQRService.cs",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Services\\VietQRService.cs",
+              "RelativeDocumentMoniker": "OnlineShop\\Services\\VietQRService.cs",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Services\\VietQRService.cs",
+              "RelativeToolTip": "OnlineShop\\Services\\VietQRService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAIwC4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T03:59:41.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\Contact\\Index.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Views\\Contact\\Index.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Views\\Contact\\Index.cshtml",
+              "RelativeToolTip": "OnlineShop\\Views\\Contact\\Index.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAYwF4AAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T14:41:37.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\NguoiDung\\Index.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Areas\\Admin\\Views\\NguoiDung\\Index.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\NguoiDung\\Index.cshtml",
+              "RelativeToolTip": "OnlineShop\\Areas\\Admin\\Views\\NguoiDung\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T12:23:46.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ThongKeController.cs",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Controllers\\ThongKeController.cs",
+              "RelativeDocumentMoniker": "OnlineShop\\Areas\\Admin\\Controllers\\ThongKeController.cs",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Controllers\\ThongKeController.cs",
+              "RelativeToolTip": "OnlineShop\\Areas\\Admin\\Controllers\\ThongKeController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwBQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T12:55:12.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\SanPham\\Edit.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Areas\\Admin\\Views\\SanPham\\Edit.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\SanPham\\Edit.cshtml",
+              "RelativeToolTip": "OnlineShop\\Areas\\Admin\\Views\\SanPham\\Edit.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAnwEwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T08:54:10.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\NguoiDung\\Delete.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Areas\\Admin\\Views\\NguoiDung\\Delete.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\NguoiDung\\Delete.cshtml",
+              "RelativeToolTip": "OnlineShop\\Areas\\Admin\\Views\\NguoiDung\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T07:51:59.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "HangSanXuatController.cs",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Controllers\\HangSanXuatController.cs",
+              "RelativeDocumentMoniker": "OnlineShop\\Areas\\Admin\\Controllers\\HangSanXuatController.cs",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Controllers\\HangSanXuatController.cs",
+              "RelativeToolTip": "OnlineShop\\Areas\\Admin\\Controllers\\HangSanXuatController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T09:04:39.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "20251122063345_Add_PhuongThucThanhToan_To_DonHang.cs",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Migrations\\20251122063345_Add_PhuongThucThanhToan_To_DonHang.cs",
+              "RelativeDocumentMoniker": "OnlineShop\\Migrations\\20251122063345_Add_PhuongThucThanhToan_To_DonHang.cs",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Migrations\\20251122063345_Add_PhuongThucThanhToan_To_DonHang.cs",
+              "RelativeToolTip": "OnlineShop\\Migrations\\20251122063345_Add_PhuongThucThanhToan_To_DonHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T06:33:46.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\TrangThai\\Index.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Areas\\Admin\\Views\\TrangThai\\Index.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\TrangThai\\Index.cshtml",
+              "RelativeToolTip": "OnlineShop\\Areas\\Admin\\Views\\TrangThai\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T12:24:02.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\SanPham\\Create.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Areas\\Admin\\Views\\SanPham\\Create.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\SanPham\\Create.cshtml",
+              "RelativeToolTip": "OnlineShop\\Areas\\Admin\\Views\\SanPham\\Create.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAC0AAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-15T08:22:19.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "DoanhThu.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\ThongKe\\DoanhThu.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Areas\\Admin\\Views\\ThongKe\\DoanhThu.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\ThongKe\\DoanhThu.cshtml",
+              "RelativeToolTip": "OnlineShop\\Areas\\Admin\\Views\\ThongKe\\DoanhThu.cshtml",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAwwIsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T13:06:46.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\LoaiSanPham\\Index.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Areas\\Admin\\Views\\LoaiSanPham\\Index.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\LoaiSanPham\\Index.cshtml",
+              "RelativeToolTip": "OnlineShop\\Areas\\Admin\\Views\\LoaiSanPham\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T12:23:40.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\SanPham\\Details.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Areas\\Admin\\Views\\SanPham\\Details.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\SanPham\\Details.cshtml",
+              "RelativeToolTip": "OnlineShop\\Areas\\Admin\\Views\\SanPham\\Details.cshtml",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAwDoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T12:58:13.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\HangSanXuat\\Index.cshtml",
+              "RelativeDocumentMoniker": "OnlineShop\\Areas\\Admin\\Views\\HangSanXuat\\Index.cshtml",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Views\\HangSanXuat\\Index.cshtml",
+              "RelativeToolTip": "OnlineShop\\Areas\\Admin\\Views\\HangSanXuat\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T12:23:29.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "TrangThaiController.cs",
+              "DocumentMoniker": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Controllers\\TrangThaiController.cs",
+              "RelativeDocumentMoniker": "OnlineShop\\Areas\\Admin\\Controllers\\TrangThaiController.cs",
+              "ToolTip": "D:\\ASP.Net\\OnlineShop\\OnlineShop\\Areas\\Admin\\Controllers\\TrangThaiController.cs",
+              "RelativeToolTip": "OnlineShop\\Areas\\Admin\\Controllers\\TrangThaiController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T09:04:58.298Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

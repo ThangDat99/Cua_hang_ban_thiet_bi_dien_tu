@@ -1,0 +1,60 @@
+﻿@model IEnumerable<OnlineShop.Models.NguoiDung>
+
+@{
+	ViewData["Title"] = "Người dùng";
+}
+
+<div class="card">
+	<h5 class="card-header">@ViewData["Title"]</h5>
+	<div class="card-body">
+		<p><a asp-action="Create" class="btn btn-success"><i class="fa-light fa-plus"></i> Thêm mới</a></p>
+		<table class="table table-sm table-hover table-striped table-bordered mb-0">
+			<thead>
+				<tr>
+					<th width="5%">STT</th>
+					<th>@Html.DisplayNameFor(model => model.HoVaTen)</th>
+					<th>@Html.DisplayNameFor(model => model.Email)</th>
+					<th>@Html.DisplayNameFor(model => model.DienThoai)</th>
+					<th>@Html.DisplayNameFor(model => model.DiaChi)</th>
+					<th>@Html.DisplayNameFor(model => model.TenDangNhap)</th>
+					<th>@Html.DisplayNameFor(model => model.Quyen)</th>
+					<th width="5%">Sửa</th>
+					<th width="5%">Xóa</th>
+				</tr>
+			</thead>
+			<tbody>
+				@{
+					var stt = 1;
+				}
+				@foreach (var item in Model)
+				{
+					<tr>
+						<td>@stt</td>
+						<td>@Html.DisplayFor(modelItem => item.HoVaTen)</td>
+						<td>@Html.DisplayFor(modelItem => item.Email)</td>
+						<td>@Html.DisplayFor(modelItem => item.DienThoai)</td>
+						<td>@Html.DisplayFor(modelItem => item.DiaChi)</td>
+						<td>@Html.DisplayFor(modelItem => item.TenDangNhap)</td>
+						<td>
+							@if (item.Quyen)
+							{
+								<span class="badge text-bg-primary">Quản lý</span>
+							}
+							else
+							{
+								<span class="badge text-bg-secondary">Khách hàng</span>
+							}
+						</td>
+						<td class="text-center">
+							<a asp-action="Edit" asp-route-id="@item.ID"><i class="fa-light fa-pen-to-square"></i></a>
+						</td>
+						<td class="text-center">
+							<a asp-action="Delete" asp-route-id="@item.ID"><i class="fa-light fa-trash-can text-danger"></i></a>
+						</td>
+					</tr>
+					stt++;
+				}
+			</tbody>
+		</table>
+	</div>
+</div>

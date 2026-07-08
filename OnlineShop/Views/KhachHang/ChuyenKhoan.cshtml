@@ -1,0 +1,79 @@
+﻿@model ChuyenKhoanVM
+
+@{
+    ViewData["Title"] = "Thanh toán chuyển khoản";
+    string fmt(long v) => string.Format("{0:N0}", v);
+}
+<div class="container my-4">
+    <div class="row">
+        <div class="col-lg-6">
+            <div class="card p-4">
+                <h5 class="mb-3">Quét mã VietQR để thanh toán</h5>
+                <p class="mb-1">Đơn hàng: <strong>@Model.DonHang.ID.ToString("00000000")</strong></p>
+                <p class="mb-1">Số tiền: <strong>@fmt((Model.Amount)+50000) đ</strong></p>
+                <p class="mb-3">Nội dung: <code>@Model.AddInfo</code></p>
+
+                @if (!string.IsNullOrEmpty(Model.QrDataUrl))
+                {
+                    <img src="@Model.QrDataUrl" alt="VietQR" style="max-width:260px;width:100%" />
+                }
+                else
+                {
+                    <div class="alert alert-warning">
+                        Không tạo được mã QR. Vui lòng thử lại hoặc chọn phương thức khác.
+                    </div>
+                }
+
+                <div class="mt-3 small text-muted">
+                    Sau khi chuyển khoản thành công, đơn hàng sẽ được xử lý tự động.
+                </div>
+
+                <a class="btn btn-outline-primary mt-3" asp-controller="KhachHang" asp-action="CheckTrangThaiDonHang">Tôi đã thanh toán</a>
+            </div>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="card p-4">
+                <h5>Chi tiết đơn hàng</h5>
+                <ul class="list-group list-group-flush">
+                    @foreach (var c in Model.DonHang.DonHang_ChiTiet!)
+                    {
+                        <li class="list-group-item d-flex justify-content-between">
+                            <span>@c.SanPham!.TenSanPham × @c.SoLuong</span>
+                            <span>@string.Format("{0:N0}", c.SoLuong * c.DonGia) đ</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <span>Phí vận chuyển</span>
+                            <span>50,000đ</span>
+                        </li>
+                    }
+                </ul>
+                <div class="d-flex justify-content-between mt-3 fw-bold">
+                    <span>Tổng</span>
+                    <span>@fmt((Model.Amount)+50000) đ</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+@section Scripts {
+    <script>
+        (function(){
+          const id = @Model.DonHang.ID;
+          const checkUrl = '@Url.Action("CheckTrangThaiDonHang", "KhachHang")' + '?donHangId=' + id;
+          const successUrl = '@Url.Action("DatHangThanhCong", "KhachHang")' + '?id=' + id;
+
+          async function ping(){
+            try{
+              const res = await fetch(checkUrl, { cache: 'no-cache' });
+              const j = await res.json();
+              if (j && j.status === 2) {
+                window.location.href = successUrl;
+              }
+            }catch(e){}
+          }
+          setInterval(ping, 3000);
+          ping();
+        })();
+    </script>
+}
